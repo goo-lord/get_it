@@ -1,4 +1,7 @@
 extends Node
+enum GameState {PLAYING, GAMEOVER}
+time: float = 60.0
+
 
 
 # Called when the node enters the scene tree for the first time.
